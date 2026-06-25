@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Veículos</title>
+  <link rel="stylesheet" href="css/style_veiculo.css">
+</head>
+<body>
+  <h1>Cadastro de Veículos</h1>
+  
+  <form id="formVeiculo">
+    <label>Modelo: <input type="text" id="modelo" required></label><br>
+    <label>Marca: <input type="text" id="marca" required></label><br>
+    <label>Placa: <input type="text" id="placa" required></label><br>
+    <label>Ano de Fabricação: <input type="number" id="ano" required></label><br>
+    <label>Valor do Veículo: <input type="number" id="valor" required></label><br>
+    
+    <p>Tipo de Combustível:</p>
+    <label><input type="radio" name="combustivel" value="gasolina" required> Gasolina</label>
+    <label><input type="radio" name="combustivel" value="etanol"> Etanol</label>
+    <label><input type="radio" name="combustivel" value="bicombustivel"> Bicombustível</label>
+    <label><input type="radio" name="combustivel" value="hibrido"> Híbrido</label>
+    <label><input type="radio" name="combustivel" value="eletrico"> Elétrico</label><br><br>
+    
+    <button type="submit">Adicionar</button>
+  </form>
+
+  <h2>Lista de Veículos</h2>
+  <ul id="listaVeiculos"></ul>
+
+  <script src="js/script_calculo.js"></script>
+  <script src="js/script_veiculo.js"></script>
+</body>
+</html>
+
